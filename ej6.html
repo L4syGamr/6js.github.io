@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Ejercicio 6 - Bucles y Acumuladores</title>
+<link rel="stylesheet" href="styles.css"></head>
+<body><h1>Ejercicio 6 - Bucles y Acumuladores</h1>
+
+<main>
+<h3>Imprimir numeros del 1 al 20 y su suma total par e impar</h3>
+<button type="button", onclick="Myfunction()">Enviar</button>
+<div class="output" id="resultado"></div></main>
+<script>
+function Myfunction(){
+let result = "";
+let sumaPar = 0;
+let sumaImpar = 0;
+for(let i=1;i<21;i++){
+result += i + "<br>";
+if (i % 2 == 0){
+sumaPar += i;
+}else if (i % 2 !== 0){
+sumaImpar += i;
+}}
+document.getElementById("resultado").innerHTML = result + "la suma total impar es " + sumaImpar + " y la par es " + sumaPar;
+}
+</script></body></html>
